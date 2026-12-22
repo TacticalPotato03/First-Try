@@ -7,82 +7,85 @@ export const profile = {
   url: 'https://travis-campbell.com',
   linkedin: 'https://www.linkedin.com/in/travisdcampbell/',
   github: 'https://github.com/TacticalPotato03',
-  location: 'Denmark',
+  location: 'Aarhus, Denmark',
   languages: ['English (native)', 'German (fluent)', 'Danish (fluent)'],
-  currentTitle: 'VP Global Channel',
+  currentTitle: 'VP of Global Channel Sales',
   currentCompany: 'Zensai',
   headline:
-    'Channel and go-to-market leader for Microsoft-ecosystem SaaS. 15+ years building partner channels across Europe.',
+    'I build and scale revenue engines for B2B SaaS companies, direct and through partners, and make them run lean with AI. 15+ years in the Microsoft ecosystem.',
   summary: [
-    'Travis Damgaard Campbell is an American commercial leader based in Denmark. For more than 15 years he has sold software that fills functional gaps in the Microsoft ecosystem, mostly through partners: first meeting room booking and calendaring at Add-on Products, then learning, performance and engagement inside Microsoft 365 and Teams at Zensai.',
-    'His work combines partner recruitment and enablement with direct enterprise selling. He has built sales teams from scratch, co-founded and sold a software company, and builds AI-native systems for sales and channel work, documented on this site.',
+    'Travis Damgaard Campbell is an American commercial leader based in Aarhus, Denmark. He joins software companies once product-market fit is proven and makes the revenue scale: new business, expansion and partner channels, ideally with the whole number in his hands.',
+    'He has done this for more than 15 years in the Microsoft ecosystem. At Add-on Products he opened international markets through resellers and direct sales, and reworked licensing and pricing to raise annual revenue 55%. At Zensai he joined as one of four sellers covering the world, when the company had under $4M in annual recurring revenue, and was part of the team that scaled it to a $50M business. He also co-founded Audit Applications, which was acquired by Revisorgruppen Danmark.',
+    'He uses AI to keep teams small and focused on the customer conversation, and documents his experiments on this site.',
   ],
   focus: [
+    'Scaling revenue after product-market fit: new business, expansion and partner channels',
     'Partner channel strategy: partner types, delivery models, pricing governance and partner self-service',
-    'Go-to-market for Microsoft ISVs (Microsoft 365, Teams, Copilot)',
-    'Building small, high-leverage sales teams',
-    'AI-native sales and channel operations',
+    'Pricing and licensing strategy',
+    'Lean, AI-native sales and channel operations',
+    'Selling into the Microsoft ecosystem (Microsoft 365, Teams, Copilot)',
   ],
   experience: [
     {
       company: 'Zensai',
       companyNote:
-        'Learning, performance and engagement software built into Microsoft 365 and Teams.',
+        'Learning, performance and engagement software built into Microsoft 365 and Teams. Grew from under $4M in annual recurring revenue to a $50M business (Microsoft customer story, 2026).',
       roles: [
         {
-          title: 'VP Global Channel',
+          title: 'VP of Global Channel Sales',
           period: 'Oct 2026 to present',
           description:
-            'Brought in to rebuild and grow the global partner channel, which accounts for a significant share of revenue. Unifying partner models that were built region by region into one standardized channel: partner types, delivery models, pricing governance and partner self-service, designed for a small team using AI.',
+            'Brought in to rebuild and grow the global partner channel. Unifying partner models that were built region by region into one standardized channel: partner types, delivery models, pricing governance and partner self-service, designed for a small team using AI.',
         },
         {
-          title: 'Sales leader, new business, Northern Europe',
-          period: '',
+          title: 'Regional Vice President of Sales',
+          period: 'Jan 2025 to Sep 2026',
           description:
-            'Led a team of five account executives winning new customers across the UK and Ireland, Benelux, DACH and the Nordics.',
+            'Led account executives across the UK and Ireland, DACH, the Nordics and Benelux, scaling direct new business in core markets.',
         },
         {
-          title: 'Sales leader, UK and Ireland',
-          period: '',
+          title: 'Sales Director',
+          period: 'Jan 2024 to Dec 2024',
           description:
-            'Built the UK and Ireland team from a single seller to five people, owning enterprise deals and partner management.',
+            'Led the UK and Ireland team through a reorganization while staying hands-on in key deals.',
         },
         {
-          title: 'Regional sales and partner lead, UK and Ireland, Middle East and Africa',
-          period: '',
+          title: 'Senior Business Manager',
+          period: 'Feb 2019 to Jan 2024',
           description:
-            'Joined as one of four salespeople covering the world during an investor-backed growth phase, each running their own territory end to end. Recruited and enabled partners and sold direct, bringing established Microsoft partners from previous work. Part of the team that grew Zensai from under $4M to over $40M in annual recurring revenue, and its sales organization from 4 to 25+ people.',
+            'Joined as one of four sellers covering the world, with full ownership of the UK and Ireland, Middle East and Africa, selling direct and through Microsoft partners. Grew the region from a solo contributor to a team of five. Won the Global Growth Accelerator Award (2023) as top revenue contributor company-wide.',
         },
       ],
     },
     {
       company: 'Audit Applications',
-      companyNote: 'Software that automates confirmation requests in the audit process.',
+      companyNote:
+        'SaaS platform that modernized audit confirmations for accounting firms in Denmark. Acquired by Revisorgruppen Danmark.',
       roles: [
         {
-          title: 'Co-founder',
-          period: 'about 5 years',
+          title: 'Co-founder, Sales and Marketing Director',
+          period: 'Mar 2015 to Mar 2020',
           description:
-            'Co-founded with a developer and an accountant. Owned sales and go-to-market, found product-market fit, won the first customers, and sold the company and product to a regional organization of accountants for use across its member firms.',
+            'Co-founded with a developer and an accountant. Owned sales and go-to-market, found product-market fit, won the first regional audit firms, and led the company through its acquisition.',
         },
       ],
     },
     {
       company: 'Add-on Products',
       companyNote:
-        'Microsoft ISV filling calendaring gaps in the Microsoft ecosystem, best known for meeting room booking.',
+        'Microsoft ISV providing enterprise Outlook and Exchange solutions, including meeting room booking.',
       roles: [
         {
-          title: 'Sales and partner lead, UK, later DACH and France',
-          period: '12 years',
+          title: 'Area Account Executive, Partner and Reseller Manager',
+          period: 'Nov 2007 to Jan 2019',
           description:
-            'Opened the UK market from Denmark, recruiting partners and closing direct deals, later adding DACH and France. Partner-led, with roughly a third of revenue sold direct to large enterprises and public sector organizations. Hit target consistently for 12 years.',
+            'Drove international expansion across EMEA and APAC, starting with the UK and later DACH and France. Recruited and developed resellers and distributors while selling direct to large enterprises and the public sector. Reworked licensing and pricing for the flagship product, raising annual revenue 55%. Hit target consistently, including through the financial crisis.',
         },
       ],
     },
   ],
   openTo:
-    'Happy to talk with founders and channel leaders about partner-led go-to-market in the Microsoft ecosystem, and about building AI-native channel operations with small teams.',
+    'Happy to talk with founders about scaling revenue after product-market fit, direct and through partners.',
 };
 
 // Plain-markdown version of the profile, served at /profile.md for AI tools.

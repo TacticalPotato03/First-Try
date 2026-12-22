@@ -217,7 +217,7 @@ tags: ["sales-leadership", "ai-native", "market-expansion"]
       <div class="card-body-inner">
         <div class="card-proof">
           <ul class="proof-list">
-            <li class="proof-item"><span class="proof-num">01</span><span class="proof-text">I was part of the sales team that scaled Zensai from under $4M to over $40M in annual recurring revenue.</span></li>
+            <li class="proof-item"><span class="proof-num">01</span><span class="proof-text">I was part of the sales team that scaled Zensai from under $4M in annual recurring revenue to a $50M business.</span></li>
             <li class="proof-item"><span class="proof-num">02</span><span class="proof-text">I bring co-founder experience and ownership mentality to every sales org I join.</span></li>
             <li class="proof-item"><span class="proof-num">03</span><span class="proof-text">I create pipeline development processes from scratch in new markets.</span></li>
             <li class="proof-item"><span class="proof-num">04</span><span class="proof-text">I design and execute go-to-market strategy where no playbook exists yet.</span></li>
