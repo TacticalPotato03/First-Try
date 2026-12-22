@@ -33,7 +33,7 @@ const jsonLd = JSON.stringify(profileJsonLd());
           <p><em>{e.companyNote}</em></p>
           <ul>
             {e.roles.map((r) => (
-              <li><strong>{r.title}</strong> ({r.period}). {r.description}</li>
+              <li><strong>{r.title}</strong>{r.period && ` (${r.period})`}. {r.description}</li>
             ))}
           </ul>
         </>

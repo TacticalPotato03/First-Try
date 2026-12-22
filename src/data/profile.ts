@@ -33,25 +33,25 @@ export const profile = {
           title: 'VP Global Channel',
           period: 'Oct 2026 to present',
           description:
-            'Responsible for the partners that resell Zensai worldwide. Building the channel operating model: partner types, delivery models, pricing governance and partner self-service.',
+            'Brought in to rebuild and grow the global partner channel, which accounts for a significant share of revenue. Unifying partner models that were built region by region into one standardized channel: partner types, delivery models, pricing governance and partner self-service, designed for a small team using AI.',
         },
         {
-          title: 'TODO_TITLE (new business, Northern Europe)',
-          period: 'TODO_DATES',
+          title: 'Sales leader, new business, Northern Europe',
+          period: '',
           description:
             'Led a team of five account executives winning new customers across the UK and Ireland, Benelux, DACH and the Nordics.',
         },
         {
-          title: 'TODO_TITLE (UK and Ireland)',
-          period: 'TODO_DATES',
+          title: 'Sales leader, UK and Ireland',
+          period: '',
           description:
             'Built the UK and Ireland team from a single seller to five people, owning enterprise deals and partner management.',
         },
         {
-          title: 'TODO_TITLE (UK and Ireland, Middle East and Africa)',
-          period: 'TODO_DATES',
+          title: 'Regional sales and partner lead, UK and Ireland, Middle East and Africa',
+          period: '',
           description:
-            'Joined as one of four salespeople worldwide during an investor-backed growth phase. Recruited and enabled partners and sold direct, bringing established Microsoft partners from previous work.',
+            'Joined as one of four salespeople covering the world during an investor-backed growth phase, each running their own territory end to end. Recruited and enabled partners and sold direct, bringing established Microsoft partners from previous work. Part of the team that grew Zensai from under $4M to over $40M in annual recurring revenue, and its sales organization from 4 to 25+ people.',
         },
       ],
     },
@@ -61,7 +61,7 @@ export const profile = {
       roles: [
         {
           title: 'Co-founder',
-          period: 'TODO_DATES (about 5 years)',
+          period: 'about 5 years',
           description:
             'Co-founded with a developer and an accountant. Owned sales and go-to-market, found product-market fit, won the first customers, and sold the company and product to a regional organization of accountants for use across its member firms.',
         },
@@ -73,15 +73,16 @@ export const profile = {
         'Microsoft ISV filling calendaring gaps in the Microsoft ecosystem, best known for meeting room booking.',
       roles: [
         {
-          title: 'TODO_TITLE',
-          period: 'TODO_DATES (12 years)',
+          title: 'Sales and partner lead, UK, later DACH and France',
+          period: '12 years',
           description:
             'Opened the UK market from Denmark, recruiting partners and closing direct deals, later adding DACH and France. Partner-led, with roughly a third of revenue sold direct to large enterprises and public sector organizations. Hit target consistently for 12 years.',
         },
       ],
     },
   ],
-  openTo: 'TODO_OPEN_TO',
+  openTo:
+    'Happy to talk with founders and channel leaders about partner-led go-to-market in the Microsoft ecosystem, and about building AI-native channel operations with small teams.',
 };
 
 // Plain-markdown version of the profile, served at /profile.md for AI tools.
@@ -111,7 +112,7 @@ export function profileMarkdown(): string {
   for (const e of p.experience) {
     lines.push(`### ${e.company}`, '', e.companyNote, '');
     for (const r of e.roles) {
-      lines.push(`- **${r.title}** (${r.period}): ${r.description}`);
+      lines.push(`- **${r.title}**${r.period ? ` (${r.period})` : ''}: ${r.description}`);
     }
     lines.push('');
   }
