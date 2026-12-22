@@ -1,7 +1,7 @@
 ---
 title: "What I Do."
 description: "Five areas I focus on. Shaped by 15+ years of building and leading sales across Europe."
-date: 2025-03-11
+date: 2026-03-11
 tags: ["sales-leadership", "ai-native", "market-expansion"]
 ---
 
@@ -217,7 +217,7 @@ tags: ["sales-leadership", "ai-native", "market-expansion"]
       <div class="card-body-inner">
         <div class="card-proof">
           <ul class="proof-list">
-            <li class="proof-item"><span class="proof-num">01</span><span class="proof-text">I scale software companies from under $4M to over $40M in annual recurring revenue.</span></li>
+            <li class="proof-item"><span class="proof-num">01</span><span class="proof-text">I was part of the sales team that scaled Zensai from under $4M in annual recurring revenue to a $50M business.</span></li>
             <li class="proof-item"><span class="proof-num">02</span><span class="proof-text">I bring co-founder experience and ownership mentality to every sales org I join.</span></li>
             <li class="proof-item"><span class="proof-num">03</span><span class="proof-text">I create pipeline development processes from scratch in new markets.</span></li>
             <li class="proof-item"><span class="proof-num">04</span><span class="proof-text">I design and execute go-to-market strategy where no playbook exists yet.</span></li>
@@ -271,7 +271,7 @@ tags: ["sales-leadership", "ai-native", "market-expansion"]
       <div class="card-body-inner">
         <div class="card-proof">
           <ul class="proof-list">
-            <li class="proof-item"><span class="proof-num">01</span><span class="proof-text">I grow sales organizations from 4 people to 25+ across multiple markets.</span></li>
+            <li class="proof-item"><span class="proof-num">01</span><span class="proof-text">I helped grow Zensai&rsquo;s sales organization from 4 sellers covering the world to 25+, and built and led my own team of five.</span></li>
             <li class="proof-item"><span class="proof-num">02</span><span class="proof-text">I coach account executives across Europe and beyond with different market dynamics.</span></li>
             <li class="proof-item"><span class="proof-num">03</span><span class="proof-text">I use call review scorecards with structured criteria for discovery quality.</span></li>
             <li class="proof-item"><span class="proof-num">04</span><span class="proof-text">I hire, develop, and promote individual contributors into senior sales roles.</span></li>

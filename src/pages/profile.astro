@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { profile, profileJsonLd } from '../data/profile';
+const jsonLd = JSON.stringify(profileJsonLd());
+---
+
+<BaseLayout
+  title="Profile"
+  description={`${profile.name}: ${profile.headline}`}
+>
+  <script type="application/ld+json" set:html={jsonLd} />
+  <div class="container">
+    <div class="page-header">
+      <h1 class="page-title">Profile</h1>
+    </div>
+
+    <div class="prose">
+      <p><strong>{profile.headline}</strong></p>
+      <p>
+        {profile.currentTitle}, {profile.currentCompany} · {profile.location} ·
+        {profile.languages.join(', ')}
+      </p>
+
+      {profile.summary.map((s) => <p>{s}</p>)}
+
+      <h2>Focus areas</h2>
+      <ul>{profile.focus.map((f) => <li>{f}</li>)}</ul>
+
+      <p>
+        <strong>Keywords:</strong> {profile.keywords.join(' · ')}<br />
+        <strong>Markets:</strong> {profile.markets}<br />
+        <strong>Ecosystem:</strong> {profile.ecosystem}
+      </p>
+
+      <h2>Experience</h2>
+      {profile.experience.map((e) => (
+        <>
+          <h3>{e.company}</h3>
+          <p><em>{e.companyNote}</em></p>
+          <ul>
+            {e.roles.map((r) => (
+              <li><strong>{r.title}</strong>{r.period && ` (${r.period})`}. {r.description}</li>
+            ))}
+          </ul>
+        </>
+      ))}
+
+      <h2>Open to</h2>
+      <p>{profile.openTo}</p>
+
+      <hr />
+      <p>
+        See <a href="/projects/capability-map/">What I do</a> for capabilities, or connect on
+        <a href={profile.linkedin}>LinkedIn</a>.
+      </p>
+      <p style="font-size: 0.85rem; color: var(--color-text-muted);">
+        For AI tools: this profile is also available as <a href="/profile.md">plain markdown</a>,
+        indexed in <a href="/llms.txt">llms.txt</a>.
+      </p>
+    </div>
+  </div>
+</BaseLayout>
