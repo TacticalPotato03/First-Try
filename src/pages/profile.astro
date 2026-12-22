@@ -26,6 +26,12 @@ const jsonLd = JSON.stringify(profileJsonLd());
       <h2>Focus areas</h2>
       <ul>{profile.focus.map((f) => <li>{f}</li>)}</ul>
 
+      <p>
+        <strong>Keywords:</strong> {profile.keywords.join(' · ')}<br />
+        <strong>Markets:</strong> {profile.markets}<br />
+        <strong>Ecosystem:</strong> {profile.ecosystem}
+      </p>
+
       <h2>Experience</h2>
       {profile.experience.map((e) => (
         <>

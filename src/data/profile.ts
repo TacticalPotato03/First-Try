@@ -25,6 +25,20 @@ export const profile = {
     'Lean, AI-native sales and channel operations',
     'Selling into the Microsoft ecosystem (Microsoft 365, Teams, Copilot)',
   ],
+  keywords: [
+    'B2B SaaS sales leadership',
+    'Go-to-market strategy',
+    'Channel sales and partner ecosystems',
+    'Partner recruitment and enablement',
+    'New business and enterprise sales',
+    'Account management and expansion',
+    'Pricing and licensing strategy',
+    'Sales team building and coaching',
+    'AI-enabled sales operations',
+  ],
+  markets: 'EMEA: UK and Ireland, DACH, Nordics, Benelux, Middle East and Africa',
+  ecosystem:
+    'Microsoft 365, Teams, Copilot, Dynamics 365 · HR tech, learning and talent development (HCM / L&D)',
   experience: [
     {
       company: 'Zensai',
@@ -109,6 +123,12 @@ export function profileMarkdown(): string {
     '',
     ...p.focus.map((f) => `- ${f}`),
     '',
+    '## Keywords',
+    '',
+    `- Focus areas: ${p.keywords.join(' · ')}`,
+    `- Markets: ${p.markets}`,
+    `- Ecosystem: ${p.ecosystem}`,
+    '',
     '## Experience',
     '',
   ];
@@ -139,7 +159,7 @@ export function profileJsonLd() {
     worksFor: { '@type': 'Organization', name: p.currentCompany },
     address: { '@type': 'PostalAddress', addressCountry: 'DK' },
     knowsLanguage: ['en', 'de', 'da'],
-    knowsAbout: p.focus,
+    knowsAbout: [...p.focus, ...p.keywords],
     sameAs: [p.linkedin, p.github],
   };
 }
