@@ -5,6 +5,7 @@
 export const profile = {
   name: 'Travis Damgaard Campbell',
   url: 'https://travis-campbell.com',
+  photo: '/travis-damgaard-campbell.jpg',
   linkedin: 'https://www.linkedin.com/in/travisdcampbell/',
   github: 'https://github.com/TacticalPotato03',
   location: 'Aarhus, Denmark',
@@ -115,6 +116,7 @@ export function profileMarkdown(): string {
     `- Languages: ${p.languages.join(', ')}`,
     `- LinkedIn: ${p.linkedin}`,
     `- Website: ${p.url}`,
+    `- Photo: ${p.url}${p.photo}`,
     '',
     '## Summary',
     '',
@@ -154,6 +156,7 @@ export function profileJsonLd() {
     '@type': 'Person',
     name: p.name,
     url: p.url,
+    image: `${p.url}${p.photo}`,
     description: p.headline,
     jobTitle: p.currentTitle,
     worksFor: { '@type': 'Organization', name: p.currentCompany },
