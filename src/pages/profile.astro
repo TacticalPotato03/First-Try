@@ -15,6 +15,7 @@ const jsonLd = JSON.stringify(profileJsonLd());
     </div>
 
     <div class="prose">
+      <img class="profile-photo" src={profile.photo} alt={profile.name} width="560" height="560" />
       <p><strong>{profile.headline}</strong></p>
       <p>
         {profile.currentTitle}, {profile.currentCompany} · {profile.location} ·
@@ -60,3 +61,22 @@ const jsonLd = JSON.stringify(profileJsonLd());
     </div>
   </div>
 </BaseLayout>
+
+<style>
+  .prose .profile-photo {
+    float: right;
+    width: 220px;
+    height: auto;
+    margin: 0.4rem 0 1.5rem 2rem;
+    border-radius: 6px;
+  }
+
+  @media (max-width: 600px) {
+    .prose .profile-photo {
+      float: none;
+      display: block;
+      width: 180px;
+      margin: 0 0 1.5rem;
+    }
+  }
+</style>
